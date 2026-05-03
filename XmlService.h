@@ -1,6 +1,7 @@
 #pragma once
 #include "Service.h"
 #include "pugixml.hpp"
+#include <string>
 
 class XmlService : public Service {
 public:
